@@ -2,6 +2,8 @@
 
 To jest wiki dla uczestników projektu - aktualna dokumentacja znajduje się w [master/README.md](https://github.com/ogoras/Tracker-czasu/blob/master/README.md)
 
+### [Wymagania projektowe](Wymagania)
+
 ## Organizacja pracy
 Umówmy się na zestaw reguł, żeby łatwiej się nam pracowało nad projektem. Jeśli komuś nie odpowiadają te reguły lub ma pomysł żeby coś ulepszyć, zgłaszać w zakładce _Issues_ albo pisać na Messengerze.
 
