@@ -6,4 +6,7 @@ To jest wiki dla uczestników projektu - aktualna dokumentacja znajduje się w m
 
 Umówmy się na zestaw reguł, żeby łatwiej się nam pracowało nad projektem. Jeśli komuś nie odpowiadają te reguły lub ma pomysł żeby coś ulepszyć, zgłaszać w zakładce _Issues_ albo pisać na Messengerze.
 
-Do projektu używamy [Android Studio](https://developer.android.com/studio). Google ma dość rozbudowany [poradnik dla początkujących](https://developer.android.com/guide), więc nie będę w Wiki opisywał szczegółów programowania w Android Studio.
+1. Do projektu używamy [Android Studio](https://developer.android.com/studio). Google ma dość rozbudowany [poradnik dla początkujących](https://developer.android.com/guide), więc nie będę w Wiki opisywał szczegółów programowania w Android Studio.
+2. Efekty pracy wrzucamy jak najczęściej na githuba, na gąłąź inną niż master. Częste commity pozwalają na łatwe cofnięcie się do dowolnego momentu w czasie i zabezpiecza przed utratą cennego czasu :) Kiedy jesteśmy zadowoleni z wynikami kodu (np. skończyliśmy klasę/moduł), tworzymy Pull request, żeby zmergować z masterem - na stronie internetowej w zakładce _Code_ robimy to przyciskiem _Compare & pull request_.
+Polecam [Github Desktop](https://desktop.github.com/) i zlinkować w nim lokalny folder zawierającym projekt Android Studio z tym repozytorium.
+3. Każdy Pull request na gałąź master musi być zatwierdzony przez 2 osoby. Wszystkie osoby wymienione w pliku CODEOWNERS powinny dostać powiadomienie o każdym pull requeście. *NIE ZATWIERDZAJMY PULL REQUESTÓW JAK LECI!* Co najmniej przejrzeć zmiany w kodzie, a najlepiej pobrać kod z mergowanej gałęzi i przetestować u siebie. Trzymamy się porządku, żeby wszystko na gałęzi master działało.
