@@ -13,9 +13,9 @@ Polecam [Github Desktop](https://desktop.github.com/) i zlinkować w nim lokalny
 4. Po każdym sprincie tagujemy aktualny commit jako v_sprint#, gdzie # to numer sprintu.
 5. W zakładce _Projects_ w projekcie _PIO_ znajduje się tablica kanban z zadaniami do wykonania. Pull requesty oraz problemy z zakładki _Issues_ same się dodają i przenoszą w miarę rozwiązywania, resztę zadań musimy dodawać sobie sami. Niech każdy wybierze sobie kartę z zakładki _To do_ i wypełni opisane tam zadania. Podpisujemy się edytując kartę (trzy kropki -> Edit note). Można też stworzyć własne karty/kolumny, żeby zobaczyć jak to działa, jednak nie zostawiajmy tego bałaganu na czas projektu.
 6. Wszelkie problemy z kodem zgłaszamy w zakładce _Issues_. Problemy opisujemy dokładnie, zamiast pisać:
-> nie działa
+    > nie działa
 
-   Piszemy:
-> Aktualna wersja programu nie uruchamia się poprawnie na moim telefonie. Nie ma obrazu, tylko czarny ekran. Dźwięk również nie działa, kliknięcie w wiszące powiadomienie aplikacji nic nie daje. Poprzednia wersja działała bez zastrzeżeń.
+    Piszemy:
+    > Aktualna wersja programu nie uruchamia się poprawnie na moim telefonie. Nie ma obrazu, tylko czarny ekran. Dźwięk również nie działa, kliknięcie w wiszące powiadomienie aplikacji nic nie daje. Poprzednia wersja działała bez zastrzeżeń.
 
    Pamiętajmy, żeby przy zgłaszaniu w prawym panelu wybrać projekt _PIO_, bo inaczej problem nie doda się do kanbana. Pozostałe elementy w prawym panelu opcjonalnie. Można dodawać screeny, linkować pliki, fragmenty kodu, etc.
