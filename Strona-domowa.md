@@ -11,8 +11,8 @@ Umówmy się na zestaw reguł, żeby łatwiej się nam pracowało nad projektem.
 Polecam [Github Desktop](https://desktop.github.com/) i zlinkować w nim lokalny folder zawierającym projekt Android Studio z tym repozytorium.
 3. Każdy Pull request na gałąź master musi być zatwierdzony przez 2 osoby. Wszystkie osoby wymienione w pliku CODEOWNERS powinny dostać powiadomienie o każdym pull requeście. **NIE ZATWIERDZAJMY PULL REQUESTÓW JAK LECI!** Co najmniej przejrzeć zmiany w kodzie, a najlepiej pobrać kod z mergowanej gałęzi i przetestować u siebie. Trzymamy się porządku, żeby wszystko na gałęzi master działało.
 4. Po każdym sprincie tagujemy aktualny commit jako v_sprint#, gdzie # to numer sprintu.
-5. W zakładce _Projects_ w projekcie _PIO_ znajduje się tablica kanban z zadaniami do wykonania. Pull requesty oraz problemy z zakładki _Issues_ same się dodają i przenoszą w miarę rozwiązywania, resztę zadań musimy dodawać sobie sami. Niech każdy wybierze sobie kartę z zakładki _To do_ i wypełni opisane tam zadania. Podpisujemy się edytując kartę (trzy kropki -> Edit note). Można też stworzyć własne karty/kolumny, żeby zobaczyć jak to działa, jednak nie zostawiajmy tego bałaganu na czas projektu.
-6. Wszelkie problemy z kodem zgłaszamy w zakładce _Issues_. Problemy opisujemy dokładnie, zamiast pisać:
+5. W zakładce [_Projects_](https://github.com/ogoras/Tracker-czasu/projects) w projekcie _PIO_ znajduje się tablica kanban z zadaniami do wykonania. Pull requesty oraz problemy z zakładki [_Issues_](https://github.com/ogoras/Tracker-czasu/issues) same się dodają i przenoszą w miarę rozwiązywania, resztę zadań musimy dodawać sobie sami. Niech każdy wybierze sobie kartę z zakładki _To do_ i wypełni opisane tam zadania. Podpisujemy się edytując kartę (trzy kropki -> Edit note). Można też stworzyć własne karty/kolumny, żeby zobaczyć jak to działa, jednak nie zostawiajmy tego bałaganu na czas projektu.
+6. Wszelkie problemy z kodem zgłaszamy w zakładce [_Issues_](https://github.com/ogoras/Tracker-czasu/issues). Problemy opisujemy dokładnie, zamiast pisać:
     > nie działa
 
     Piszemy:
